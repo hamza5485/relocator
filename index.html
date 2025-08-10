@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relocation Timeline - Sydney to Perth</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>🏡 Interstate Relocation Timeline</h1>
+    <h2 class="subtitle">Sydney → Perth</h2>
+
+    <div class="color-guide">
+      <h3>🎨 Color Guide:</h3>
+      <div class="color-guide-grid">
+        <div><span class="color-indicator blue"></span> <strong>Blue:</strong> Information & Logistics</div>
+        <div><span class="color-indicator yellow"></span> <strong>Yellow:</strong> Important Deadlines</div>
+        <div><span class="color-indicator green"></span> <strong>Green:</strong> Positive Milestones</div>
+      </div>
+    </div>
+
+    <div class="input-section">
+      <div class="input-group">
+        <label for="leaseStart">Perth Lease Start Date:</label>
+        <input type="date" id="leaseStart" min="2025-08-24">
+        <button onclick="generateTimeline()">Generate Timeline</button>
+      </div>
+    </div>
+
+    <div id="results" class="hidden">
+      <h2 style="margin-bottom: 20px; color: #333;">📅 Your Relocation Timeline</h2>
+
+      <div
+        style="background: #e3f2fd; padding: 15px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid #2196f3;">
+        <strong style="color: #1976d2;">📌 Timeline Estimates:</strong>
+        <p style="margin: 5px 0 0 0; color: #555; font-size: 0.95em;">This timeline uses typical estimates for planning
+          purposes. Actual packing may take 1-2 days, and shipping typically ranges from 10-12 days. We use 11 days for
+          illustration. Adjust your bookings based on confirmed dates from your moving company.</p>
+      </div>
+
+      <div id="timeline" class="timeline"></div>
+
+      <div class="summary">
+        <h3>📊 Key Information</h3>
+        <div id="summaryContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
